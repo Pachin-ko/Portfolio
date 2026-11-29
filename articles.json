@@ -1,5 +1,5 @@
 {
-  "last_updated": "28 November 2026 à 15:53 UTC",
+  "last_updated": "29 November 2026 à 15:56 UTC",
   "articles": [
     {
       "source": "Nature – Quantum Information",
@@ -54,6 +54,30 @@
       "title": "Benchmarking the photophysics of a rigid square-planar Ni(II) complex using GASSCF, MC-PDFT, and TDDFT",
       "link": "https://pubs.aip.org/aip/jcp/article/165/20/204104/3409189/Benchmarking-the-photophysics-of-a-rigid-square",
       "date": "23 Nov 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "Alice and Bob's Roadmap: Our Path to Useful Quantum Computing",
+      "link": "https://alice-bob.com/blog/quantum-computing-roadmap/",
+      "date": "29 Nov 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "Shor Enough? On Quantum Computing's Killer Benchmark, and the Future of Crypto",
+      "link": "https://quantumvillage.substack.com/p/shor-enough",
+      "date": "26 Nov 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "Quint Computing Secures €9.1M Round for German Quantum Computing",
+      "link": "https://www.quint-computing.com/news/quint-computing-secures-9-1-million-record-first-funding-round/",
+      "date": "24 Nov 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "Quantum computing's first real-world payoff may come in energy",
+      "link": "https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html",
+      "date": "22 Nov 2026"
     }
   ]
 }
