@@ -1,5 +1,5 @@
 {
-  "last_updated": "29 November 2026 à 15:56 UTC",
+  "last_updated": "30 November 2026 à 19:50 UTC",
   "articles": [
     {
       "source": "Nature – Quantum Information",
@@ -38,22 +38,10 @@
       "date": "25 Nov 2026"
     },
     {
-      "source": "Physics Today",
-      "title": "Quantum flow algorithm: Quantum simulations of chemical systems using reduced quantum resources and constant depth quantum circuits",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/20/201101/3409211/Quantum-flow-algorithm-Quantum-simulations-of",
-      "date": "23 Nov 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Spectroscopic characterization of PH 4  ●  radical and PH 4  +  cation: A matrix isolation and CCSD(T) study",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/20/204302/3409195/Spectroscopic-characterization-of-PH4-radical-and",
-      "date": "23 Nov 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Benchmarking the photophysics of a rigid square-planar Ni(II) complex using GASSCF, MC-PDFT, and TDDFT",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/20/204104/3409189/Benchmarking-the-photophysics-of-a-rigid-square",
-      "date": "23 Nov 2026"
+      "source": "Hacker News – Quantum",
+      "title": "Quantum Computing for Software Engineers – Leanpub",
+      "link": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "date": "30 Nov 2026"
     },
     {
       "source": "Hacker News – Quantum",
@@ -72,12 +60,6 @@
       "title": "Quint Computing Secures €9.1M Round for German Quantum Computing",
       "link": "https://www.quint-computing.com/news/quint-computing-secures-9-1-million-record-first-funding-round/",
       "date": "24 Nov 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "Quantum computing's first real-world payoff may come in energy",
-      "link": "https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html",
-      "date": "22 Nov 2026"
     }
   ]
 }
