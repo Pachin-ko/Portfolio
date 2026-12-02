@@ -1,6 +1,18 @@
 {
-  "last_updated": "30 November 2026 à 19:50 UTC",
+  "last_updated": "02 December 2026 à 03:47 UTC",
   "articles": [
+    {
+      "source": "MIT Technology Review – Quantum",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "date": "01 Dec 2026"
+    },
+    {
+      "source": "MIT Technology Review – Quantum",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "date": "01 Dec 2026"
+    },
     {
       "source": "Nature – Quantum Information",
       "title": "Efficient Hamiltonian dynamics tomography",
@@ -20,46 +32,22 @@
       "date": "27 Nov 2026"
     },
     {
-      "source": "Nature – Quantum Information",
-      "title": "Regional attention transformers for spatially structured open quantum dynamics",
-      "link": "https://www.nature.com/articles/s41534-026-01414-9",
-      "date": "24 Nov 2026"
-    },
-    {
-      "source": "Nature – Quantum Information",
-      "title": "Transmon qutrit-based simulation of spin-1 AKLT systems",
-      "link": "https://www.nature.com/articles/s41534-026-01421-w",
-      "date": "24 Nov 2026"
+      "source": "Physics Today",
+      "title": "Quantum hot carrier spectra in plasmonic catalysis",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/21/214701/3409430/Quantum-hot-carrier-spectra-in-plasmonic-catalysis",
+      "date": "01 Dec 2026"
     },
     {
       "source": "Physics Today",
-      "title": "gREST-ABMD: A general enhanced-sampling framework for free-energy calculations across QM/MM, coarse-grained, and all-atom models",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/20/205103/3409301/gREST-ABMD-A-general-enhanced-sampling-framework",
-      "date": "25 Nov 2026"
+      "title": "Quantum stereodynamic control of intramolecular isotope effects in the nonadiabatic Be + ( 2 P) + HD reaction at low collision energies",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/21/214301/3409429/Quantum-stereodynamic-control-of-intramolecular",
+      "date": "01 Dec 2026"
     },
     {
-      "source": "Hacker News – Quantum",
-      "title": "Quantum Computing for Software Engineers – Leanpub",
-      "link": "https://leanpub.com/quantum-computing-for-software-engineers",
-      "date": "30 Nov 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "Alice and Bob's Roadmap: Our Path to Useful Quantum Computing",
-      "link": "https://alice-bob.com/blog/quantum-computing-roadmap/",
-      "date": "29 Nov 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "Shor Enough? On Quantum Computing's Killer Benchmark, and the Future of Crypto",
-      "link": "https://quantumvillage.substack.com/p/shor-enough",
-      "date": "26 Nov 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "Quint Computing Secures €9.1M Round for German Quantum Computing",
-      "link": "https://www.quint-computing.com/news/quint-computing-secures-9-1-million-record-first-funding-round/",
-      "date": "24 Nov 2026"
+      "source": "Physics Today",
+      "title": "Unifying time-independent and time-dependent Franck–Condon pictures in quantum mechanochemistry via the linear coupling approximation",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/21/214103/3409428/Unifying-time-independent-and-time-dependent",
+      "date": "01 Dec 2026"
     }
   ]
 }
