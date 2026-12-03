@@ -1,5 +1,5 @@
 {
-  "last_updated": "02 December 2026 à 03:47 UTC",
+  "last_updated": "03 December 2026 à 08:29 UTC",
   "articles": [
     {
       "source": "MIT Technology Review – Quantum",
@@ -12,6 +12,12 @@
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "date": "01 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Two-particle quantum interference in a nonlinear optical medium",
+      "link": "https://www.nature.com/articles/s41534-026-01411-y",
+      "date": "02 Dec 2026"
     },
     {
       "source": "Nature – Quantum Information",
@@ -30,6 +36,12 @@
       "title": "Super-resolution imaging via photon enumeration",
       "link": "https://www.nature.com/articles/s41534-026-01413-w",
       "date": "27 Nov 2026"
+    },
+    {
+      "source": "Physics Today",
+      "title": "Effect of symmetry-breaking charge transfer on the Lippert–Mataga plot in donor–acceptor–donor chromophores: Interplay of quantum electronic and classical orientational solvent polarization",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/21/214304/3409544/Effect-of-symmetry-breaking-charge-transfer-on-the",
+      "date": "02 Dec 2026"
     },
     {
       "source": "Physics Today",
