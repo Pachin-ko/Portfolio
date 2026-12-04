@@ -1,23 +1,16 @@
 # ⚛️ Veille Quantum Computing
 
-> 🔄 Mise à jour automatique — dernière actualisation : **03 December 2026 à 08:29 UTC**
+> 🔄 Mise à jour automatique — dernière actualisation : **04 December 2026 à 15:31 UTC**
 
 Cette page recense automatiquement les derniers articles sur l'informatique quantique,
 agrégés depuis des sources académiques, tech et communautaires.
 
 ---
 
-## 📰 MIT Technology Review – Quantum
-
-- [The Download: AI’s impacts on cryptography and medicine](https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/) — *01 Dec 2026*
-- [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) — *01 Dec 2026*
-
 ## 📰 Nature – Quantum Information
 
 - [Two-particle quantum interference in a nonlinear optical medium](https://www.nature.com/articles/s41534-026-01411-y) — *02 Dec 2026*
 - [Efficient Hamiltonian dynamics tomography](https://www.nature.com/articles/s41534-026-01422-9) — *28 Nov 2026*
-- [Universal sequential quantum hypothesis testing](https://www.nature.com/articles/s41534-026-01420-x) — *27 Nov 2026*
-- [Super-resolution imaging via photon enumeration](https://www.nature.com/articles/s41534-026-01413-w) — *27 Nov 2026*
 
 ## 📰 Physics Today
 
