@@ -1,17 +1,17 @@
 {
-  "last_updated": "04 December 2026 à 15:31 UTC",
+  "last_updated": "05 December 2026 à 15:59 UTC",
   "articles": [
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Resource robustness as a thermodynamic currency: work advantages and preparation costs of nonclassical states",
+      "link": "https://www.nature.com/articles/s41534-026-01406-9",
+      "date": "04 Dec 2026"
+    },
     {
       "source": "Nature – Quantum Information",
       "title": "Two-particle quantum interference in a nonlinear optical medium",
       "link": "https://www.nature.com/articles/s41534-026-01411-y",
       "date": "02 Dec 2026"
-    },
-    {
-      "source": "Nature – Quantum Information",
-      "title": "Efficient Hamiltonian dynamics tomography",
-      "link": "https://www.nature.com/articles/s41534-026-01422-9",
-      "date": "28 Nov 2026"
     },
     {
       "source": "Physics Today",
@@ -36,6 +36,36 @@
       "title": "Unifying time-independent and time-dependent Franck–Condon pictures in quantum mechanochemistry via the linear coupling approximation",
       "link": "https://pubs.aip.org/aip/jcp/article/165/21/214103/3409428/Unifying-time-independent-and-time-dependent",
       "date": "01 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "GPU chips could be vital for quantum computing as well as AI",
+      "link": "https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/",
+      "date": "04 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "AI, Crypto, and Quantum Computing",
+      "link": "https://www.lesswrong.com/posts/YJNf7d3iAWsZHnktY/ai-crypto-and-quantum-computing",
+      "date": "04 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "Show HN: I wrote a (free) book on Quantum Computing for Software Engineers",
+      "link": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "date": "04 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "IBM Quantum Computing: The year of advantage and what comes next",
+      "link": "https://www.ibm.com/quantum/blog/qdc-2026",
+      "date": "03 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "Quantum Computing for Software Engineers – Leanpub",
+      "link": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "date": "30 Nov 2026"
     }
   ]
 }
