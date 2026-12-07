@@ -1,6 +1,12 @@
 {
-  "last_updated": "06 December 2026 à 16:01 UTC",
+  "last_updated": "07 December 2026 à 20:22 UTC",
   "articles": [
+    {
+      "source": "Nature – Quantum Information",
+      "title": "A quantum algorithm with polylogarithmic depth per Trotter step for the extended Hubbard model",
+      "link": "https://www.nature.com/articles/s41534-026-01387-9",
+      "date": "07 Dec 2026"
+    },
     {
       "source": "Nature – Quantum Information",
       "title": "Resource robustness as a thermodynamic currency: work advantages and preparation costs of nonclassical states",

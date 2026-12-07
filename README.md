@@ -1,6 +1,6 @@
 # ⚛️ Veille Quantum Computing
 
-> 🔄 Mise à jour automatique — dernière actualisation : **06 December 2026 à 16:01 UTC**
+> 🔄 Mise à jour automatique — dernière actualisation : **07 December 2026 à 20:22 UTC**
 
 Cette page recense automatiquement les derniers articles sur l'informatique quantique,
 agrégés depuis des sources académiques, tech et communautaires.
@@ -9,6 +9,7 @@ agrégés depuis des sources académiques, tech et communautaires.
 
 ## 📰 Nature – Quantum Information
 
+- [A quantum algorithm with polylogarithmic depth per Trotter step for the extended Hubbard model](https://www.nature.com/articles/s41534-026-01387-9) — *07 Dec 2026*
 - [Resource robustness as a thermodynamic currency: work advantages and preparation costs of nonclassical states](https://www.nature.com/articles/s41534-026-01406-9) — *04 Dec 2026*
 - [Two-particle quantum interference in a nonlinear optical medium](https://www.nature.com/articles/s41534-026-01411-y) — *02 Dec 2026*
 
