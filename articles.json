@@ -1,5 +1,5 @@
 {
-  "last_updated": "07 December 2026 à 20:22 UTC",
+  "last_updated": "08 December 2026 à 19:12 UTC",
   "articles": [
     {
       "source": "Nature – Quantum Information",
@@ -21,27 +21,15 @@
     },
     {
       "source": "Physics Today",
+      "title": "Open quantum system embedded in an optimized reservoir of molecules",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/21/214110/3409793/Open-quantum-system-embedded-in-an-optimized",
+      "date": "07 Dec 2026"
+    },
+    {
+      "source": "Physics Today",
       "title": "Effect of symmetry-breaking charge transfer on the Lippert–Mataga plot in donor–acceptor–donor chromophores: Interplay of quantum electronic and classical orientational solvent polarization",
       "link": "https://pubs.aip.org/aip/jcp/article/165/21/214304/3409544/Effect-of-symmetry-breaking-charge-transfer-on-the",
       "date": "02 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Quantum hot carrier spectra in plasmonic catalysis",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/21/214701/3409430/Quantum-hot-carrier-spectra-in-plasmonic-catalysis",
-      "date": "01 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Quantum stereodynamic control of intramolecular isotope effects in the nonadiabatic Be + ( 2 P) + HD reaction at low collision energies",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/21/214301/3409429/Quantum-stereodynamic-control-of-intramolecular",
-      "date": "01 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Unifying time-independent and time-dependent Franck–Condon pictures in quantum mechanochemistry via the linear coupling approximation",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/21/214103/3409428/Unifying-time-independent-and-time-dependent",
-      "date": "01 Dec 2026"
     }
   ]
 }

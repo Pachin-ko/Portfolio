@@ -1,6 +1,6 @@
 # ⚛️ Veille Quantum Computing
 
-> 🔄 Mise à jour automatique — dernière actualisation : **07 December 2026 à 20:22 UTC**
+> 🔄 Mise à jour automatique — dernière actualisation : **08 December 2026 à 19:12 UTC**
 
 Cette page recense automatiquement les derniers articles sur l'informatique quantique,
 agrégés depuis des sources académiques, tech et communautaires.
@@ -15,10 +15,8 @@ agrégés depuis des sources académiques, tech et communautaires.
 
 ## 📰 Physics Today
 
+- [Open quantum system embedded in an optimized reservoir of molecules](https://pubs.aip.org/aip/jcp/article/165/21/214110/3409793/Open-quantum-system-embedded-in-an-optimized) — *07 Dec 2026*
 - [Effect of symmetry-breaking charge transfer on the Lippert–Mataga plot in donor–acceptor–donor chromophores: Interplay of quantum electronic and classical orientational solvent polarization](https://pubs.aip.org/aip/jcp/article/165/21/214304/3409544/Effect-of-symmetry-breaking-charge-transfer-on-the) — *02 Dec 2026*
-- [Quantum hot carrier spectra in plasmonic catalysis](https://pubs.aip.org/aip/jcp/article/165/21/214701/3409430/Quantum-hot-carrier-spectra-in-plasmonic-catalysis) — *01 Dec 2026*
-- [Quantum stereodynamic control of intramolecular isotope effects in the nonadiabatic Be + ( 2 P) + HD reaction at low collision energies](https://pubs.aip.org/aip/jcp/article/165/21/214301/3409429/Quantum-stereodynamic-control-of-intramolecular) — *01 Dec 2026*
-- [Unifying time-independent and time-dependent Franck–Condon pictures in quantum mechanochemistry via the linear coupling approximation](https://pubs.aip.org/aip/jcp/article/165/21/214103/3409428/Unifying-time-independent-and-time-dependent) — *01 Dec 2026*
 
 ---
 
