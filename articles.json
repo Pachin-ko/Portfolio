@@ -1,6 +1,30 @@
 {
-  "last_updated": "08 December 2026 à 19:12 UTC",
+  "last_updated": "09 December 2026 à 21:54 UTC",
   "articles": [
+    {
+      "source": "Quanta Magazine",
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "date": "09 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Fermionic-Adapted Shadow Tomography for dynamical correlation functions",
+      "link": "https://www.nature.com/articles/s41534-026-01386-w",
+      "date": "09 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Generalized <InlineEquation ID=\"IEq1\"><EquationSource Format=\"TEX\">$${{\\mathbb{Z}}}_{p}$$</EquationSource><EquationSource Format=\"MATHML\"><math><msub><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow><mrow><mi>p</mi></mrow></msub></math></EquationSource></InlineEquation> toric codes as qudit low-density parity-check codes",
+      "link": "https://www.nature.com/articles/s41534-026-01437-2",
+      "date": "09 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Nonlocal continuous-variable gates by amplified optical connections",
+      "link": "https://www.nature.com/articles/s41534-026-01409-6",
+      "date": "08 Dec 2026"
+    },
     {
       "source": "Nature – Quantum Information",
       "title": "A quantum algorithm with polylogarithmic depth per Trotter step for the extended Hubbard model",
@@ -14,22 +38,28 @@
       "date": "04 Dec 2026"
     },
     {
-      "source": "Nature – Quantum Information",
-      "title": "Two-particle quantum interference in a nonlinear optical medium",
-      "link": "https://www.nature.com/articles/s41534-026-01411-y",
-      "date": "02 Dec 2026"
+      "source": "Physics Today",
+      "title": "Toward understanding the electronic structure of isolated benzoxazole derivatives by synchrotron radiation",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/22/224302/3409882/Toward-understanding-the-electronic-structure-of",
+      "date": "08 Dec 2026"
     },
     {
       "source": "Physics Today",
-      "title": "Open quantum system embedded in an optimized reservoir of molecules",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/21/214110/3409793/Open-quantum-system-embedded-in-an-optimized",
-      "date": "07 Dec 2026"
+      "title": "An embedding method with constant potential boundary conditions",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/22/224104/3409877/An-embedding-method-with-constant-potential",
+      "date": "08 Dec 2026"
     },
     {
       "source": "Physics Today",
-      "title": "Effect of symmetry-breaking charge transfer on the Lippert–Mataga plot in donor–acceptor–donor chromophores: Interplay of quantum electronic and classical orientational solvent polarization",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/21/214304/3409544/Effect-of-symmetry-breaking-charge-transfer-on-the",
-      "date": "02 Dec 2026"
+      "title": "AutoSolvate 2.0: Automated preparation of chemically diverse explicit-solvent systems for multiscale molecular simulation",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/22/222501/3409873/AutoSolvate-2-0-Automated-preparation-of",
+      "date": "08 Dec 2026"
+    },
+    {
+      "source": "Physics Today",
+      "title": "A resolution to the Marcus–Rehm–Weller paradox in electron transfer",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/22/221101/3409870/A-resolution-to-the-Marcus-Rehm-Weller-paradox-in",
+      "date": "08 Dec 2026"
     }
   ]
 }
