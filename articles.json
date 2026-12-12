@@ -1,5 +1,5 @@
 {
-  "last_updated": "12 December 2026 à 00:00 UTC",
+  "last_updated": "12 December 2026 à 22:50 UTC",
   "articles": [
     {
       "source": "Quanta Magazine",
@@ -39,6 +39,12 @@
     },
     {
       "source": "Physics Today",
+      "title": "Formulation of Brownian chain molecular dynamics and the path-resolved quasi-density operator",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/22/224117/3410215/Formulation-of-Brownian-chain-molecular-dynamics",
+      "date": "11 Dec 2026"
+    },
+    {
+      "source": "Physics Today",
       "title": "Perturbation of CO A 1 Π by a 3 Π should have been undetectable: Detection, mechanism, and surprises",
       "link": "https://pubs.aip.org/aip/jcp/article/165/22/224309/3410088/Perturbation-of-CO-A1-by-a3-should-have-been",
       "date": "10 Dec 2026"
@@ -60,12 +66,6 @@
       "title": "Double-hybrid quality reactivity in converged quantum environments at GGA-like speed: Comparing local correlation and local quantum embedding accelerators",
       "link": "https://pubs.aip.org/aip/jcp/article/165/22/224112/3410078/Double-hybrid-quality-reactivity-in-converged",
       "date": "10 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "QTAIM-guided equivariant graph neural network for multi-property prediction and screening of energetic molecules",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/22/224111/3410010/QTAIM-guided-equivariant-graph-neural-network-for",
-      "date": "09 Dec 2026"
     }
   ]
 }

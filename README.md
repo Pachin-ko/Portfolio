@@ -1,6 +1,6 @@
 # ⚛️ Veille Quantum Computing
 
-> 🔄 Mise à jour automatique — dernière actualisation : **12 December 2026 à 00:00 UTC**
+> 🔄 Mise à jour automatique — dernière actualisation : **12 December 2026 à 22:50 UTC**
 
 Cette page recense automatiquement les derniers articles sur l'informatique quantique,
 agrégés depuis des sources académiques, tech et communautaires.
@@ -21,11 +21,11 @@ agrégés depuis des sources académiques, tech et communautaires.
 
 ## 📰 Physics Today
 
+- [Formulation of Brownian chain molecular dynamics and the path-resolved quasi-density operator](https://pubs.aip.org/aip/jcp/article/165/22/224117/3410215/Formulation-of-Brownian-chain-molecular-dynamics) — *11 Dec 2026*
 - [Perturbation of CO A 1 Π by a 3 Π should have been undetectable: Detection, mechanism, and surprises](https://pubs.aip.org/aip/jcp/article/165/22/224309/3410088/Perturbation-of-CO-A1-by-a3-should-have-been) — *10 Dec 2026*
 - [Experimental and DFT insights into Mn-doped NiS 2  nanostructures for high-performance supercapacitors](https://pubs.aip.org/aip/jcp/article/165/22/224703/3410087/Experimental-and-DFT-insights-into-Mn-doped-NiS2) — *10 Dec 2026*
 - [One-bond-flip dynamics in the conformationally constrained green fluorescent protein chromophore](https://pubs.aip.org/aip/jcp/article/165/22/225101/3410084/One-bond-flip-dynamics-in-the-conformationally) — *10 Dec 2026*
 - [Double-hybrid quality reactivity in converged quantum environments at GGA-like speed: Comparing local correlation and local quantum embedding accelerators](https://pubs.aip.org/aip/jcp/article/165/22/224112/3410078/Double-hybrid-quality-reactivity-in-converged) — *10 Dec 2026*
-- [QTAIM-guided equivariant graph neural network for multi-property prediction and screening of energetic molecules](https://pubs.aip.org/aip/jcp/article/165/22/224111/3410010/QTAIM-guided-equivariant-graph-neural-network-for) — *09 Dec 2026*
 
 ---
 
