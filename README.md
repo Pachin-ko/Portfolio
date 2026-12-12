@@ -1,6 +1,6 @@
 # ⚛️ Veille Quantum Computing
 
-> 🔄 Mise à jour automatique — dernière actualisation : **10 December 2026 à 23:39 UTC**
+> 🔄 Mise à jour automatique — dernière actualisation : **12 December 2026 à 00:00 UTC**
 
 Cette page recense automatiquement les derniers articles sur l'informatique quantique,
 agrégés depuis des sources académiques, tech et communautaires.
@@ -21,19 +21,11 @@ agrégés depuis des sources académiques, tech et communautaires.
 
 ## 📰 Physics Today
 
+- [Perturbation of CO A 1 Π by a 3 Π should have been undetectable: Detection, mechanism, and surprises](https://pubs.aip.org/aip/jcp/article/165/22/224309/3410088/Perturbation-of-CO-A1-by-a3-should-have-been) — *10 Dec 2026*
+- [Experimental and DFT insights into Mn-doped NiS 2  nanostructures for high-performance supercapacitors](https://pubs.aip.org/aip/jcp/article/165/22/224703/3410087/Experimental-and-DFT-insights-into-Mn-doped-NiS2) — *10 Dec 2026*
+- [One-bond-flip dynamics in the conformationally constrained green fluorescent protein chromophore](https://pubs.aip.org/aip/jcp/article/165/22/225101/3410084/One-bond-flip-dynamics-in-the-conformationally) — *10 Dec 2026*
+- [Double-hybrid quality reactivity in converged quantum environments at GGA-like speed: Comparing local correlation and local quantum embedding accelerators](https://pubs.aip.org/aip/jcp/article/165/22/224112/3410078/Double-hybrid-quality-reactivity-in-converged) — *10 Dec 2026*
 - [QTAIM-guided equivariant graph neural network for multi-property prediction and screening of energetic molecules](https://pubs.aip.org/aip/jcp/article/165/22/224111/3410010/QTAIM-guided-equivariant-graph-neural-network-for) — *09 Dec 2026*
-- [Toward understanding the electronic structure of isolated benzoxazole derivatives by synchrotron radiation](https://pubs.aip.org/aip/jcp/article/165/22/224302/3409882/Toward-understanding-the-electronic-structure-of) — *08 Dec 2026*
-- [An embedding method with constant potential boundary conditions](https://pubs.aip.org/aip/jcp/article/165/22/224104/3409877/An-embedding-method-with-constant-potential) — *08 Dec 2026*
-- [AutoSolvate 2.0: Automated preparation of chemically diverse explicit-solvent systems for multiscale molecular simulation](https://pubs.aip.org/aip/jcp/article/165/22/222501/3409873/AutoSolvate-2-0-Automated-preparation-of) — *08 Dec 2026*
-- [A resolution to the Marcus–Rehm–Weller paradox in electron transfer](https://pubs.aip.org/aip/jcp/article/165/22/221101/3409870/A-resolution-to-the-Marcus-Rehm-Weller-paradox-in) — *08 Dec 2026*
-
-## 📰 Hacker News – Quantum
-
-- [Something Strange Is Going on with Quantum Computing](https://www.youtube.com/watch?v=yn0CqeYfmTM) — *08 Dec 2026*
-- [Exlusive: Quantum Computing – Epstein Files Document Register](https://www.reddit.com/r/QuantumEconomy/s/t6h4AQFP6y) — *08 Dec 2026*
-- [AI Quantum Computing Discoveries Presents Threats to Secrets](https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets) — *08 Dec 2026*
-- [GPU chips could be vital for quantum computing as well as AI](https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/) — *04 Dec 2026*
-- [AI, Crypto, and Quantum Computing](https://www.lesswrong.com/posts/YJNf7d3iAWsZHnktY/ai-crypto-and-quantum-computing) — *04 Dec 2026*
 
 ---
 
