@@ -1,6 +1,6 @@
 # ⚛️ Veille Quantum Computing
 
-> 🔄 Mise à jour automatique — dernière actualisation : **12 December 2026 à 22:50 UTC**
+> 🔄 Mise à jour automatique — dernière actualisation : **13 December 2026 à 22:25 UTC**
 
 Cette page recense automatiquement les derniers articles sur l'informatique quantique,
 agrégés depuis des sources académiques, tech et communautaires.
@@ -26,6 +26,14 @@ agrégés depuis des sources académiques, tech et communautaires.
 - [Experimental and DFT insights into Mn-doped NiS 2  nanostructures for high-performance supercapacitors](https://pubs.aip.org/aip/jcp/article/165/22/224703/3410087/Experimental-and-DFT-insights-into-Mn-doped-NiS2) — *10 Dec 2026*
 - [One-bond-flip dynamics in the conformationally constrained green fluorescent protein chromophore](https://pubs.aip.org/aip/jcp/article/165/22/225101/3410084/One-bond-flip-dynamics-in-the-conformationally) — *10 Dec 2026*
 - [Double-hybrid quality reactivity in converged quantum environments at GGA-like speed: Comparing local correlation and local quantum embedding accelerators](https://pubs.aip.org/aip/jcp/article/165/22/224112/3410078/Double-hybrid-quality-reactivity-in-converged) — *10 Dec 2026*
+
+## 📰 Hacker News – Quantum
+
+- [The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) — *13 Dec 2026*
+- [Quantum Computing for Software Engineers [audio]](https://overcommitted.dev/quantum-computing-for-software-engineers-hype-reality-and-getting-started-with-marcus-edwards/) — *12 Dec 2026*
+- [The US Commerce Department imposes export restrictions on quantum computing](https://telecom.economictimes.indiatimes.com/news/internet/us-to-impose-export-controls-on-quantum-computing-technology/136670748) — *12 Dec 2026*
+- [Something Strange Is Going on with Quantum Computing](https://www.youtube.com/watch?v=yn0CqeYfmTM) — *08 Dec 2026*
+- [Exlusive: Quantum Computing – Epstein Files Document Register](https://www.reddit.com/r/QuantumEconomy/s/t6h4AQFP6y) — *08 Dec 2026*
 
 ---
 
