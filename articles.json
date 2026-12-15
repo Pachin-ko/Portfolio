@@ -1,11 +1,17 @@
 {
-  "last_updated": "13 December 2026 à 22:25 UTC",
+  "last_updated": "15 December 2026 à 02:59 UTC",
   "articles": [
     {
       "source": "Quanta Magazine",
       "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
       "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
       "date": "09 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction",
+      "link": "https://www.nature.com/articles/s41534-026-01442-5",
+      "date": "14 Dec 2026"
     },
     {
       "source": "Nature – Quantum Information",
@@ -24,18 +30,6 @@
       "title": "Generalized <InlineEquation ID=\"IEq1\"><EquationSource Format=\"TEX\">$${{\\mathbb{Z}}}_{p}$$</EquationSource><EquationSource Format=\"MATHML\"><math><msub><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow><mrow><mi>p</mi></mrow></msub></math></EquationSource></InlineEquation> toric codes as qudit low-density parity-check codes",
       "link": "https://www.nature.com/articles/s41534-026-01437-2",
       "date": "09 Dec 2026"
-    },
-    {
-      "source": "Nature – Quantum Information",
-      "title": "Nonlocal continuous-variable gates by amplified optical connections",
-      "link": "https://www.nature.com/articles/s41534-026-01409-6",
-      "date": "08 Dec 2026"
-    },
-    {
-      "source": "Nature – Quantum Information",
-      "title": "A quantum algorithm with polylogarithmic depth per Trotter step for the extended Hubbard model",
-      "link": "https://www.nature.com/articles/s41534-026-01387-9",
-      "date": "07 Dec 2026"
     },
     {
       "source": "Physics Today",
@@ -69,6 +63,18 @@
     },
     {
       "source": "Hacker News – Quantum",
+      "title": "IBM Puts a Price Tag on Quantum Computing",
+      "link": "https://www.barrons.com/articles/ibm-stock-quantum-computing-revenue-target-0b87f67f",
+      "date": "14 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "The Superhuman Era in Quantum Computing Theory",
+      "link": "https://scottaaronson.blog/?p=10487",
+      "date": "14 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
       "title": "The Superhuman Era in Quantum Computing Theory",
       "link": "https://scottaaronson.blog/?p=10487",
       "date": "13 Dec 2026"
@@ -84,18 +90,6 @@
       "title": "The US Commerce Department imposes export restrictions on quantum computing",
       "link": "https://telecom.economictimes.indiatimes.com/news/internet/us-to-impose-export-controls-on-quantum-computing-technology/136670748",
       "date": "12 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "Something Strange Is Going on with Quantum Computing",
-      "link": "https://www.youtube.com/watch?v=yn0CqeYfmTM",
-      "date": "08 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "Exlusive: Quantum Computing – Epstein Files Document Register",
-      "link": "https://www.reddit.com/r/QuantumEconomy/s/t6h4AQFP6y",
-      "date": "08 Dec 2026"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # ⚛️ Veille Quantum Computing
 
-> 🔄 Mise à jour automatique — dernière actualisation : **13 December 2026 à 22:25 UTC**
+> 🔄 Mise à jour automatique — dernière actualisation : **15 December 2026 à 02:59 UTC**
 
 Cette page recense automatiquement les derniers articles sur l'informatique quantique,
 agrégés depuis des sources académiques, tech et communautaires.
@@ -13,11 +13,10 @@ agrégés depuis des sources académiques, tech et communautaires.
 
 ## 📰 Nature – Quantum Information
 
+- [Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction](https://www.nature.com/articles/s41534-026-01442-5) — *14 Dec 2026*
 - [Efficient direct quantum state tomography using fan-out couplings](https://www.nature.com/articles/s41534-026-01419-4) — *10 Dec 2026*
 - [Fermionic-Adapted Shadow Tomography for dynamical correlation functions](https://www.nature.com/articles/s41534-026-01386-w) — *09 Dec 2026*
 - [Generalized <InlineEquation ID="IEq1"><EquationSource Format="TEX">$${{\mathbb{Z}}}_{p}$$</EquationSource><EquationSource Format="MATHML"><math><msub><mrow><mi mathvariant="double-struck">Z</mi></mrow><mrow><mi>p</mi></mrow></msub></math></EquationSource></InlineEquation> toric codes as qudit low-density parity-check codes](https://www.nature.com/articles/s41534-026-01437-2) — *09 Dec 2026*
-- [Nonlocal continuous-variable gates by amplified optical connections](https://www.nature.com/articles/s41534-026-01409-6) — *08 Dec 2026*
-- [A quantum algorithm with polylogarithmic depth per Trotter step for the extended Hubbard model](https://www.nature.com/articles/s41534-026-01387-9) — *07 Dec 2026*
 
 ## 📰 Physics Today
 
@@ -29,11 +28,11 @@ agrégés depuis des sources académiques, tech et communautaires.
 
 ## 📰 Hacker News – Quantum
 
+- [IBM Puts a Price Tag on Quantum Computing](https://www.barrons.com/articles/ibm-stock-quantum-computing-revenue-target-0b87f67f) — *14 Dec 2026*
+- [The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) — *14 Dec 2026*
 - [The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) — *13 Dec 2026*
 - [Quantum Computing for Software Engineers [audio]](https://overcommitted.dev/quantum-computing-for-software-engineers-hype-reality-and-getting-started-with-marcus-edwards/) — *12 Dec 2026*
 - [The US Commerce Department imposes export restrictions on quantum computing](https://telecom.economictimes.indiatimes.com/news/internet/us-to-impose-export-controls-on-quantum-computing-technology/136670748) — *12 Dec 2026*
-- [Something Strange Is Going on with Quantum Computing](https://www.youtube.com/watch?v=yn0CqeYfmTM) — *08 Dec 2026*
-- [Exlusive: Quantum Computing – Epstein Files Document Register](https://www.reddit.com/r/QuantumEconomy/s/t6h4AQFP6y) — *08 Dec 2026*
 
 ---
 
