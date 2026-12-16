@@ -1,11 +1,17 @@
 {
-  "last_updated": "16 December 2026 à 02:43 UTC",
+  "last_updated": "16 December 2026 à 17:40 UTC",
   "articles": [
     {
-      "source": "Quanta Magazine",
-      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-      "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-      "date": "09 Dec 2026"
+      "source": "MIT Technology Review – Quantum",
+      "title": "Making data security an advantage in the AI era",
+      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "date": "16 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Quantum optimization with exact geodesic transport",
+      "link": "https://www.nature.com/articles/s41534-026-01425-6",
+      "date": "16 Dec 2026"
     },
     {
       "source": "Nature – Quantum Information",
@@ -27,63 +33,33 @@
     },
     {
       "source": "Physics Today",
-      "title": "Formulation of Brownian chain molecular dynamics and the path-resolved quasi-density operator",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/22/224117/3410215/Formulation-of-Brownian-chain-molecular-dynamics",
-      "date": "11 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Perturbation of CO A 1 Π by a 3 Π should have been undetectable: Detection, mechanism, and surprises",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/22/224309/3410088/Perturbation-of-CO-A1-by-a3-should-have-been",
-      "date": "10 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Experimental and DFT insights into Mn-doped NiS 2  nanostructures for high-performance supercapacitors",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/22/224703/3410087/Experimental-and-DFT-insights-into-Mn-doped-NiS2",
-      "date": "10 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "One-bond-flip dynamics in the conformationally constrained green fluorescent protein chromophore",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/22/225101/3410084/One-bond-flip-dynamics-in-the-conformationally",
-      "date": "10 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Double-hybrid quality reactivity in converged quantum environments at GGA-like speed: Comparing local correlation and local quantum embedding accelerators",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/22/224112/3410078/Double-hybrid-quality-reactivity-in-converged",
-      "date": "10 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures",
-      "link": "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
+      "title": "Wavefunction-based periodic quantum chemistry",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/231501/3410384/Wavefunction-based-periodic-quantum-chemistry",
       "date": "15 Dec 2026"
     },
     {
-      "source": "Hacker News – Quantum",
-      "title": "IBM Puts a Price Tag on Quantum Computing",
-      "link": "https://www.barrons.com/articles/ibm-stock-quantum-computing-revenue-target-0b87f67f",
-      "date": "14 Dec 2026"
+      "source": "Physics Today",
+      "title": "Ionization-controlled heavy-atom migration in diiodoacetylene",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/231101/3410372/Ionization-controlled-heavy-atom-migration-in",
+      "date": "15 Dec 2026"
     },
     {
-      "source": "Hacker News – Quantum",
-      "title": "The Superhuman Era in Quantum Computing Theory",
-      "link": "https://scottaaronson.blog/?p=10487",
-      "date": "14 Dec 2026"
+      "source": "Physics Today",
+      "title": "Nuclear quantum effects in the thermal conductivity of solid hydrogen",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234106/3410371/Nuclear-quantum-effects-in-the-thermal",
+      "date": "15 Dec 2026"
     },
     {
-      "source": "Hacker News – Quantum",
-      "title": "The Superhuman Era in Quantum Computing Theory",
-      "link": "https://scottaaronson.blog/?p=10487",
-      "date": "13 Dec 2026"
+      "source": "Physics Today",
+      "title": "2 7 -ribbon formation in chromophore-free gas-phase peptides with three peptide bonds",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234301/3410369/27-ribbon-formation-in-chromophore-free-gas-phase",
+      "date": "15 Dec 2026"
     },
     {
-      "source": "Hacker News – Quantum",
-      "title": "Quantum Computing for Software Engineers [audio]",
-      "link": "https://overcommitted.dev/quantum-computing-for-software-engineers-hype-reality-and-getting-started-with-marcus-edwards/",
-      "date": "12 Dec 2026"
+      "source": "Physics Today",
+      "title": "Automated unitary coupled cluster circuit design via differentiable quantum architecture search",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234104/3410368/Automated-unitary-coupled-cluster-circuit-design",
+      "date": "15 Dec 2026"
     }
   ]
 }
