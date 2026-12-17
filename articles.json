@@ -1,5 +1,5 @@
 {
-  "last_updated": "16 December 2026 à 17:40 UTC",
+  "last_updated": "17 December 2026 à 13:53 UTC",
   "articles": [
     {
       "source": "MIT Technology Review – Quantum",
@@ -26,40 +26,64 @@
       "date": "14 Dec 2026"
     },
     {
-      "source": "Nature – Quantum Information",
-      "title": "Efficient direct quantum state tomography using fan-out couplings",
-      "link": "https://www.nature.com/articles/s41534-026-01419-4",
-      "date": "10 Dec 2026"
+      "source": "Physics Today",
+      "title": "Investigating gas–surface scattering dynamics using near-surface velocity-map imaging",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234202/3410521/Investigating-gas-surface-scattering-dynamics",
+      "date": "16 Dec 2026"
     },
     {
       "source": "Physics Today",
-      "title": "Wavefunction-based periodic quantum chemistry",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/23/231501/3410384/Wavefunction-based-periodic-quantum-chemistry",
-      "date": "15 Dec 2026"
+      "title": "Resolving hidden rotational coherence in x-ray-excited molecules from a final-state snapshot",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234304/3410517/Resolving-hidden-rotational-coherence-in-x-ray",
+      "date": "16 Dec 2026"
     },
     {
       "source": "Physics Today",
-      "title": "Ionization-controlled heavy-atom migration in diiodoacetylene",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/23/231101/3410372/Ionization-controlled-heavy-atom-migration-in",
-      "date": "15 Dec 2026"
+      "title": "Dynamics and spectra of open quantum systems coupled to anharmonic environments",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234107/3410505/Dynamics-and-spectra-of-open-quantum-systems",
+      "date": "16 Dec 2026"
     },
     {
       "source": "Physics Today",
-      "title": "Nuclear quantum effects in the thermal conductivity of solid hydrogen",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234106/3410371/Nuclear-quantum-effects-in-the-thermal",
-      "date": "15 Dec 2026"
+      "title": "Disentangling membrane phase and temperature effects on protein–lipid interaction dynamics: An IR spectroscopic approach",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234203/3410503/Disentangling-membrane-phase-and-temperature",
+      "date": "16 Dec 2026"
     },
     {
       "source": "Physics Today",
-      "title": "2 7 -ribbon formation in chromophore-free gas-phase peptides with three peptide bonds",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234301/3410369/27-ribbon-formation-in-chromophore-free-gas-phase",
+      "title": "Computational investigation of the inhibition mechanism of xanthine oxidase by oxadiazole derivatives",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/235103/3410497/Computational-investigation-of-the-inhibition",
+      "date": "16 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "The Superhuman Era in Quantum Computing Theory",
+      "link": "https://scottaaronson.blog/?p=10487",
+      "date": "17 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "The Coming ChatGPT Moment for Quantum Computing",
+      "link": "https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885",
+      "date": "16 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures",
+      "link": "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
       "date": "15 Dec 2026"
     },
     {
-      "source": "Physics Today",
-      "title": "Automated unitary coupled cluster circuit design via differentiable quantum architecture search",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234104/3410368/Automated-unitary-coupled-cluster-circuit-design",
-      "date": "15 Dec 2026"
+      "source": "Hacker News – Quantum",
+      "title": "IBM Puts a Price Tag on Quantum Computing",
+      "link": "https://www.barrons.com/articles/ibm-stock-quantum-computing-revenue-target-0b87f67f",
+      "date": "14 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "The Superhuman Era in Quantum Computing Theory",
+      "link": "https://scottaaronson.blog/?p=10487",
+      "date": "14 Dec 2026"
     }
   ]
 }
