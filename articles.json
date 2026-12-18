@@ -1,11 +1,29 @@
 {
-  "last_updated": "17 December 2026 à 13:53 UTC",
+  "last_updated": "18 December 2026 à 13:31 UTC",
   "articles": [
     {
       "source": "MIT Technology Review – Quantum",
       "title": "Making data security an advantage in the AI era",
       "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
       "date": "16 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Experimental observation of the operational quantum speed limit",
+      "link": "https://www.nature.com/articles/s41534-026-01448-z",
+      "date": "18 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Unbiased quantum simulation of time-dependent many-body dynamics",
+      "link": "https://www.nature.com/articles/s41534-026-01432-7",
+      "date": "17 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Quantum metrology in transmission electron microscopy",
+      "link": "https://www.nature.com/articles/s41534-026-01430-9",
+      "date": "17 Dec 2026"
     },
     {
       "source": "Nature – Quantum Information",
@@ -20,10 +38,16 @@
       "date": "15 Dec 2026"
     },
     {
-      "source": "Nature – Quantum Information",
-      "title": "Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction",
-      "link": "https://www.nature.com/articles/s41534-026-01442-5",
-      "date": "14 Dec 2026"
+      "source": "Physics Today",
+      "title": "Geometric response in open quantum systems: Coherence, curvature, and susceptibility",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234114/3410598/Geometric-response-in-open-quantum-systems",
+      "date": "17 Dec 2026"
+    },
+    {
+      "source": "Physics Today",
+      "title": "Becke weights as a partitioning scheme for phase space electronic structure theory",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/231102/3410595/Becke-weights-as-a-partitioning-scheme-for-phase",
+      "date": "17 Dec 2026"
     },
     {
       "source": "Physics Today",
@@ -42,48 +66,6 @@
       "title": "Dynamics and spectra of open quantum systems coupled to anharmonic environments",
       "link": "https://pubs.aip.org/aip/jcp/article/165/23/234107/3410505/Dynamics-and-spectra-of-open-quantum-systems",
       "date": "16 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Disentangling membrane phase and temperature effects on protein–lipid interaction dynamics: An IR spectroscopic approach",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234203/3410503/Disentangling-membrane-phase-and-temperature",
-      "date": "16 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Computational investigation of the inhibition mechanism of xanthine oxidase by oxadiazole derivatives",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/23/235103/3410497/Computational-investigation-of-the-inhibition",
-      "date": "16 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "The Superhuman Era in Quantum Computing Theory",
-      "link": "https://scottaaronson.blog/?p=10487",
-      "date": "17 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "The Coming ChatGPT Moment for Quantum Computing",
-      "link": "https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885",
-      "date": "16 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures",
-      "link": "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
-      "date": "15 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "IBM Puts a Price Tag on Quantum Computing",
-      "link": "https://www.barrons.com/articles/ibm-stock-quantum-computing-revenue-target-0b87f67f",
-      "date": "14 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "The Superhuman Era in Quantum Computing Theory",
-      "link": "https://scottaaronson.blog/?p=10487",
-      "date": "14 Dec 2026"
     }
   ]
 }
