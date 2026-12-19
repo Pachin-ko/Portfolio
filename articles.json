@@ -1,12 +1,6 @@
 {
-  "last_updated": "18 December 2026 à 13:31 UTC",
+  "last_updated": "19 December 2026 à 12:52 UTC",
   "articles": [
-    {
-      "source": "MIT Technology Review – Quantum",
-      "title": "Making data security an advantage in the AI era",
-      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "date": "16 Dec 2026"
-    },
     {
       "source": "Nature – Quantum Information",
       "title": "Experimental observation of the operational quantum speed limit",
@@ -39,6 +33,18 @@
     },
     {
       "source": "Physics Today",
+      "title": "Quantum thermodynamics near the border of a one-dimensional Bose gas",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234502/3410652/Quantum-thermodynamics-near-the-border-of-a-one",
+      "date": "18 Dec 2026"
+    },
+    {
+      "source": "Physics Today",
+      "title": "Quantum Boltzmann equation self-consistent-field for the entropic regularization of mean-field singularities",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234116/3410651/Quantum-Boltzmann-equation-self-consistent-field",
+      "date": "18 Dec 2026"
+    },
+    {
+      "source": "Physics Today",
       "title": "Geometric response in open quantum systems: Coherence, curvature, and susceptibility",
       "link": "https://pubs.aip.org/aip/jcp/article/165/23/234114/3410598/Geometric-response-in-open-quantum-systems",
       "date": "17 Dec 2026"
@@ -56,16 +62,34 @@
       "date": "16 Dec 2026"
     },
     {
-      "source": "Physics Today",
-      "title": "Resolving hidden rotational coherence in x-ray-excited molecules from a final-state snapshot",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234304/3410517/Resolving-hidden-rotational-coherence-in-x-ray",
+      "source": "Hacker News – Quantum",
+      "title": "The mineral that could unlock quantum computing [video]",
+      "link": "https://www.youtube.com/watch?v=djTsxHHHJZs",
+      "date": "19 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "The Superhuman Era in Quantum Computing Theory",
+      "link": "https://scottaaronson.blog/?p=10487",
+      "date": "17 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "The Coming ChatGPT Moment for Quantum Computing",
+      "link": "https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885",
       "date": "16 Dec 2026"
     },
     {
-      "source": "Physics Today",
-      "title": "Dynamics and spectra of open quantum systems coupled to anharmonic environments",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234107/3410505/Dynamics-and-spectra-of-open-quantum-systems",
-      "date": "16 Dec 2026"
+      "source": "Hacker News – Quantum",
+      "title": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures",
+      "link": "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
+      "date": "15 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "IBM Puts a Price Tag on Quantum Computing",
+      "link": "https://www.barrons.com/articles/ibm-stock-quantum-computing-revenue-target-0b87f67f",
+      "date": "14 Dec 2026"
     }
   ]
 }

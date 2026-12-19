@@ -1,15 +1,11 @@
 # ⚛️ Veille Quantum Computing
 
-> 🔄 Mise à jour automatique — dernière actualisation : **18 December 2026 à 13:31 UTC**
+> 🔄 Mise à jour automatique — dernière actualisation : **19 December 2026 à 12:52 UTC**
 
 Cette page recense automatiquement les derniers articles sur l'informatique quantique,
 agrégés depuis des sources académiques, tech et communautaires.
 
 ---
-
-## 📰 MIT Technology Review – Quantum
-
-- [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) — *16 Dec 2026*
 
 ## 📰 Nature – Quantum Information
 
@@ -21,11 +17,19 @@ agrégés depuis des sources académiques, tech et communautaires.
 
 ## 📰 Physics Today
 
+- [Quantum thermodynamics near the border of a one-dimensional Bose gas](https://pubs.aip.org/aip/jcp/article/165/23/234502/3410652/Quantum-thermodynamics-near-the-border-of-a-one) — *18 Dec 2026*
+- [Quantum Boltzmann equation self-consistent-field for the entropic regularization of mean-field singularities](https://pubs.aip.org/aip/jcp/article/165/23/234116/3410651/Quantum-Boltzmann-equation-self-consistent-field) — *18 Dec 2026*
 - [Geometric response in open quantum systems: Coherence, curvature, and susceptibility](https://pubs.aip.org/aip/jcp/article/165/23/234114/3410598/Geometric-response-in-open-quantum-systems) — *17 Dec 2026*
 - [Becke weights as a partitioning scheme for phase space electronic structure theory](https://pubs.aip.org/aip/jcp/article/165/23/231102/3410595/Becke-weights-as-a-partitioning-scheme-for-phase) — *17 Dec 2026*
 - [Investigating gas–surface scattering dynamics using near-surface velocity-map imaging](https://pubs.aip.org/aip/jcp/article/165/23/234202/3410521/Investigating-gas-surface-scattering-dynamics) — *16 Dec 2026*
-- [Resolving hidden rotational coherence in x-ray-excited molecules from a final-state snapshot](https://pubs.aip.org/aip/jcp/article/165/23/234304/3410517/Resolving-hidden-rotational-coherence-in-x-ray) — *16 Dec 2026*
-- [Dynamics and spectra of open quantum systems coupled to anharmonic environments](https://pubs.aip.org/aip/jcp/article/165/23/234107/3410505/Dynamics-and-spectra-of-open-quantum-systems) — *16 Dec 2026*
+
+## 📰 Hacker News – Quantum
+
+- [The mineral that could unlock quantum computing [video]](https://www.youtube.com/watch?v=djTsxHHHJZs) — *19 Dec 2026*
+- [The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) — *17 Dec 2026*
+- [The Coming ChatGPT Moment for Quantum Computing](https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885) — *16 Dec 2026*
+- [Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures](https://proof-and-cipher.plainchili3.chatgpt.site/alarms) — *15 Dec 2026*
+- [IBM Puts a Price Tag on Quantum Computing](https://www.barrons.com/articles/ibm-stock-quantum-computing-revenue-target-0b87f67f) — *14 Dec 2026*
 
 ---
 
