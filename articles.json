@@ -1,5 +1,5 @@
 {
-  "last_updated": "19 December 2026 à 12:52 UTC",
+  "last_updated": "20 December 2026 à 12:57 UTC",
   "articles": [
     {
       "source": "Nature – Quantum Information",
@@ -63,6 +63,12 @@
     },
     {
       "source": "Hacker News – Quantum",
+      "title": "Quantum Computing as a Future Career",
+      "link": "https://news.ycombinator.com/item?id=50975400",
+      "date": "20 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
       "title": "The mineral that could unlock quantum computing [video]",
       "link": "https://www.youtube.com/watch?v=djTsxHHHJZs",
       "date": "19 Dec 2026"
@@ -84,12 +90,6 @@
       "title": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures",
       "link": "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
       "date": "15 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "IBM Puts a Price Tag on Quantum Computing",
-      "link": "https://www.barrons.com/articles/ibm-stock-quantum-computing-revenue-target-0b87f67f",
-      "date": "14 Dec 2026"
     }
   ]
 }

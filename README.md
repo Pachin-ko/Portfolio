@@ -1,6 +1,6 @@
 # ⚛️ Veille Quantum Computing
 
-> 🔄 Mise à jour automatique — dernière actualisation : **19 December 2026 à 12:52 UTC**
+> 🔄 Mise à jour automatique — dernière actualisation : **20 December 2026 à 12:57 UTC**
 
 Cette page recense automatiquement les derniers articles sur l'informatique quantique,
 agrégés depuis des sources académiques, tech et communautaires.
@@ -25,11 +25,11 @@ agrégés depuis des sources académiques, tech et communautaires.
 
 ## 📰 Hacker News – Quantum
 
+- [Quantum Computing as a Future Career](https://news.ycombinator.com/item?id=50975400) — *20 Dec 2026*
 - [The mineral that could unlock quantum computing [video]](https://www.youtube.com/watch?v=djTsxHHHJZs) — *19 Dec 2026*
 - [The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) — *17 Dec 2026*
 - [The Coming ChatGPT Moment for Quantum Computing](https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885) — *16 Dec 2026*
 - [Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures](https://proof-and-cipher.plainchili3.chatgpt.site/alarms) — *15 Dec 2026*
-- [IBM Puts a Price Tag on Quantum Computing](https://www.barrons.com/articles/ibm-stock-quantum-computing-revenue-target-0b87f67f) — *14 Dec 2026*
 
 ---
 
