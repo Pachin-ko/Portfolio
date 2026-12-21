@@ -1,6 +1,6 @@
 # ⚛️ Veille Quantum Computing
 
-> 🔄 Mise à jour automatique — dernière actualisation : **20 December 2026 à 12:57 UTC**
+> 🔄 Mise à jour automatique — dernière actualisation : **21 December 2026 à 16:27 UTC**
 
 Cette page recense automatiquement les derniers articles sur l'informatique quantique,
 agrégés depuis des sources académiques, tech et communautaires.
@@ -9,11 +9,11 @@ agrégés depuis des sources académiques, tech et communautaires.
 
 ## 📰 Nature – Quantum Information
 
+- [Floquet diamond sensor with Heisenberg-scaling precision](https://www.nature.com/articles/s41534-026-01456-z) — *21 Dec 2026*
+- [Noise-resilient quantum metrology with quantum computing](https://www.nature.com/articles/s41534-026-01440-7) — *21 Dec 2026*
 - [Experimental observation of the operational quantum speed limit](https://www.nature.com/articles/s41534-026-01448-z) — *18 Dec 2026*
 - [Unbiased quantum simulation of time-dependent many-body dynamics](https://www.nature.com/articles/s41534-026-01432-7) — *17 Dec 2026*
 - [Quantum metrology in transmission electron microscopy](https://www.nature.com/articles/s41534-026-01430-9) — *17 Dec 2026*
-- [Quantum optimization with exact geodesic transport](https://www.nature.com/articles/s41534-026-01425-6) — *16 Dec 2026*
-- [Flexible qubit allocation of network resource states](https://www.nature.com/articles/s41534-026-01416-7) — *15 Dec 2026*
 
 ## 📰 Physics Today
 
@@ -22,14 +22,6 @@ agrégés depuis des sources académiques, tech et communautaires.
 - [Geometric response in open quantum systems: Coherence, curvature, and susceptibility](https://pubs.aip.org/aip/jcp/article/165/23/234114/3410598/Geometric-response-in-open-quantum-systems) — *17 Dec 2026*
 - [Becke weights as a partitioning scheme for phase space electronic structure theory](https://pubs.aip.org/aip/jcp/article/165/23/231102/3410595/Becke-weights-as-a-partitioning-scheme-for-phase) — *17 Dec 2026*
 - [Investigating gas–surface scattering dynamics using near-surface velocity-map imaging](https://pubs.aip.org/aip/jcp/article/165/23/234202/3410521/Investigating-gas-surface-scattering-dynamics) — *16 Dec 2026*
-
-## 📰 Hacker News – Quantum
-
-- [Quantum Computing as a Future Career](https://news.ycombinator.com/item?id=50975400) — *20 Dec 2026*
-- [The mineral that could unlock quantum computing [video]](https://www.youtube.com/watch?v=djTsxHHHJZs) — *19 Dec 2026*
-- [The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) — *17 Dec 2026*
-- [The Coming ChatGPT Moment for Quantum Computing](https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885) — *16 Dec 2026*
-- [Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures](https://proof-and-cipher.plainchili3.chatgpt.site/alarms) — *15 Dec 2026*
 
 ---
 

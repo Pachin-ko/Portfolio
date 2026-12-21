@@ -1,6 +1,18 @@
 {
-  "last_updated": "20 December 2026 à 12:57 UTC",
+  "last_updated": "21 December 2026 à 16:27 UTC",
   "articles": [
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Floquet diamond sensor with Heisenberg-scaling precision",
+      "link": "https://www.nature.com/articles/s41534-026-01456-z",
+      "date": "21 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Noise-resilient quantum metrology with quantum computing",
+      "link": "https://www.nature.com/articles/s41534-026-01440-7",
+      "date": "21 Dec 2026"
+    },
     {
       "source": "Nature – Quantum Information",
       "title": "Experimental observation of the operational quantum speed limit",
@@ -18,18 +30,6 @@
       "title": "Quantum metrology in transmission electron microscopy",
       "link": "https://www.nature.com/articles/s41534-026-01430-9",
       "date": "17 Dec 2026"
-    },
-    {
-      "source": "Nature – Quantum Information",
-      "title": "Quantum optimization with exact geodesic transport",
-      "link": "https://www.nature.com/articles/s41534-026-01425-6",
-      "date": "16 Dec 2026"
-    },
-    {
-      "source": "Nature – Quantum Information",
-      "title": "Flexible qubit allocation of network resource states",
-      "link": "https://www.nature.com/articles/s41534-026-01416-7",
-      "date": "15 Dec 2026"
     },
     {
       "source": "Physics Today",
@@ -60,36 +60,6 @@
       "title": "Investigating gas–surface scattering dynamics using near-surface velocity-map imaging",
       "link": "https://pubs.aip.org/aip/jcp/article/165/23/234202/3410521/Investigating-gas-surface-scattering-dynamics",
       "date": "16 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "Quantum Computing as a Future Career",
-      "link": "https://news.ycombinator.com/item?id=50975400",
-      "date": "20 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "The mineral that could unlock quantum computing [video]",
-      "link": "https://www.youtube.com/watch?v=djTsxHHHJZs",
-      "date": "19 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "The Superhuman Era in Quantum Computing Theory",
-      "link": "https://scottaaronson.blog/?p=10487",
-      "date": "17 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "The Coming ChatGPT Moment for Quantum Computing",
-      "link": "https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885",
-      "date": "16 Dec 2026"
-    },
-    {
-      "source": "Hacker News – Quantum",
-      "title": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures",
-      "link": "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
-      "date": "15 Dec 2026"
     }
   ]
 }
