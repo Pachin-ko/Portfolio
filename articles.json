@@ -1,6 +1,30 @@
 {
-  "last_updated": "21 December 2026 à 16:27 UTC",
+  "last_updated": "22 December 2026 à 14:43 UTC",
   "articles": [
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Superactivation and incompressibility of genuine multipartite entanglement",
+      "link": "https://www.nature.com/articles/s41534-026-01444-3",
+      "date": "22 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Engineering multi-mode ultracold bosonic squeezed states using Monte-Carlo optimization",
+      "link": "https://www.nature.com/articles/s41534-026-01392-y",
+      "date": "22 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Digital continuous-variable quantum communication",
+      "link": "https://www.nature.com/articles/s41534-026-01394-w",
+      "date": "22 Dec 2026"
+    },
+    {
+      "source": "Nature – Quantum Information",
+      "title": "Evaluating the performance of quantum processing units with LR-QAOA at large width and depth",
+      "link": "https://www.nature.com/articles/s41534-026-01441-6",
+      "date": "22 Dec 2026"
+    },
     {
       "source": "Nature – Quantum Information",
       "title": "Floquet diamond sensor with Heisenberg-scaling precision",
@@ -8,28 +32,10 @@
       "date": "21 Dec 2026"
     },
     {
-      "source": "Nature – Quantum Information",
-      "title": "Noise-resilient quantum metrology with quantum computing",
-      "link": "https://www.nature.com/articles/s41534-026-01440-7",
+      "source": "Physics Today",
+      "title": "Machine-learning-assisted identification of key carotenoid conformers in mixture using Raman signatures",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234307/3410715/Machine-learning-assisted-identification-of-key",
       "date": "21 Dec 2026"
-    },
-    {
-      "source": "Nature – Quantum Information",
-      "title": "Experimental observation of the operational quantum speed limit",
-      "link": "https://www.nature.com/articles/s41534-026-01448-z",
-      "date": "18 Dec 2026"
-    },
-    {
-      "source": "Nature – Quantum Information",
-      "title": "Unbiased quantum simulation of time-dependent many-body dynamics",
-      "link": "https://www.nature.com/articles/s41534-026-01432-7",
-      "date": "17 Dec 2026"
-    },
-    {
-      "source": "Nature – Quantum Information",
-      "title": "Quantum metrology in transmission electron microscopy",
-      "link": "https://www.nature.com/articles/s41534-026-01430-9",
-      "date": "17 Dec 2026"
     },
     {
       "source": "Physics Today",
@@ -56,9 +62,33 @@
       "date": "17 Dec 2026"
     },
     {
-      "source": "Physics Today",
-      "title": "Investigating gas–surface scattering dynamics using near-surface velocity-map imaging",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/23/234202/3410521/Investigating-gas-surface-scattering-dynamics",
+      "source": "Hacker News – Quantum",
+      "title": "China may be concealing quantum computing progress, US experts warn",
+      "link": "https://www.politico.com/news/2026/12/21/china-commission-encryption-data-harvesting-01222837",
+      "date": "22 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "Quantum Computing as a Future Career",
+      "link": "https://news.ycombinator.com/item?id=50975400",
+      "date": "20 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "The mineral that could unlock quantum computing [video]",
+      "link": "https://www.youtube.com/watch?v=djTsxHHHJZs",
+      "date": "19 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "The Superhuman Era in Quantum Computing Theory",
+      "link": "https://scottaaronson.blog/?p=10487",
+      "date": "17 Dec 2026"
+    },
+    {
+      "source": "Hacker News – Quantum",
+      "title": "The Coming ChatGPT Moment for Quantum Computing",
+      "link": "https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885",
       "date": "16 Dec 2026"
     }
   ]
