@@ -1,22 +1,16 @@
 # ⚛️ Veille Quantum Computing
 
-> 🔄 Mise à jour automatique — dernière actualisation : **23 December 2026 à 14:31 UTC**
+> 🔄 Mise à jour automatique — dernière actualisation : **24 December 2026 à 14:31 UTC**
 
 Cette page recense automatiquement les derniers articles sur l'informatique quantique,
 agrégés depuis des sources académiques, tech et communautaires.
 
 ---
 
-## 📰 Nature – Quantum Information
-
-- [Quantum speedup in transfer of quantum states](https://www.nature.com/articles/s41534-026-01445-2) — *22 Dec 2026*
-- [Entanglement and information scrambling in long-range measurement-only circuits](https://www.nature.com/articles/s41534-026-01405-w) — *22 Dec 2026*
-- [Superactivation and incompressibility of genuine multipartite entanglement](https://www.nature.com/articles/s41534-026-01444-3) — *22 Dec 2026*
-- [Engineering multi-mode ultracold bosonic squeezed states using Monte-Carlo optimization](https://www.nature.com/articles/s41534-026-01392-y) — *22 Dec 2026*
-- [Digital continuous-variable quantum communication](https://www.nature.com/articles/s41534-026-01394-w) — *22 Dec 2026*
-
 ## 📰 Physics Today
 
+- [Global potential energy surface of the HNSi/HSiN system and quasi-classical and quantum dynamics of the Si + NH → H + SiN reaction](https://pubs.aip.org/aip/jcp/article/165/24/244301/3410995/Global-potential-energy-surface-of-the-HNSi-HSiN) — *23 Dec 2026*
+- [Vibronic coupling and nonadiabatic dynamics underlying the photoelectron spectrum of dichloromethane (CH 2 Cl 2 ): A theoretical perspective](https://pubs.aip.org/aip/jcp/article/165/24/244107/3410982/Vibronic-coupling-and-nonadiabatic-dynamics) — *23 Dec 2026*
 - [Correlated memory effect of environment in radical-pair magnetoreception](https://pubs.aip.org/aip/jcp/article/165/24/244102/3410939/Correlated-memory-effect-of-environment-in-radical) — *22 Dec 2026*
 
 ---
