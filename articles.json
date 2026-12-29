@@ -1,6 +1,12 @@
 {
-  "last_updated": "28 December 2026 à 17:23 UTC",
+  "last_updated": "29 December 2026 à 15:31 UTC",
   "articles": [
+    {
+      "source": "Physics Today",
+      "title": "Automated generation and execution of large-scale semidefinite programs for variational two-electron reduced density matrix theory",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244113/3411200/Automated-generation-and-execution-of-large-scale",
+      "date": "28 Dec 2026"
+    },
     {
       "source": "Physics Today",
       "title": "Competitive interactions and vibrational coupling in lanthanide separations using flexible receptors",
@@ -18,12 +24,6 @@
       "title": "Vibronic coupling and nonadiabatic dynamics underlying the photoelectron spectrum of dichloromethane (CH 2 Cl 2 ): A theoretical perspective",
       "link": "https://pubs.aip.org/aip/jcp/article/165/24/244107/3410982/Vibronic-coupling-and-nonadiabatic-dynamics",
       "date": "23 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Correlated memory effect of environment in radical-pair magnetoreception",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244102/3410939/Correlated-memory-effect-of-environment-in-radical",
-      "date": "22 Dec 2026"
     }
   ]
 }
