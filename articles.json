@@ -1,6 +1,12 @@
 {
-  "last_updated": "29 December 2026 à 15:31 UTC",
+  "last_updated": "30 December 2026 à 14:47 UTC",
   "articles": [
+    {
+      "source": "Physics Today",
+      "title": "Hydrogen migration-mediated ring-opening fragmentation of pyridine dication",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244306/3411233/Hydrogen-migration-mediated-ring-opening",
+      "date": "29 Dec 2026"
+    },
     {
       "source": "Physics Today",
       "title": "Automated generation and execution of large-scale semidefinite programs for variational two-electron reduced density matrix theory",
@@ -12,18 +18,6 @@
       "title": "Competitive interactions and vibrational coupling in lanthanide separations using flexible receptors",
       "link": "https://pubs.aip.org/aip/jcp/article/165/24/244904/3411085/Competitive-interactions-and-vibrational-coupling",
       "date": "24 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Global potential energy surface of the HNSi/HSiN system and quasi-classical and quantum dynamics of the Si + NH → H + SiN reaction",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244301/3410995/Global-potential-energy-surface-of-the-HNSi-HSiN",
-      "date": "23 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Vibronic coupling and nonadiabatic dynamics underlying the photoelectron spectrum of dichloromethane (CH 2 Cl 2 ): A theoretical perspective",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244107/3410982/Vibronic-coupling-and-nonadiabatic-dynamics",
-      "date": "23 Dec 2026"
     }
   ]
 }
