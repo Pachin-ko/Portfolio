@@ -1,23 +1,35 @@
 {
-  "last_updated": "30 December 2026 à 14:47 UTC",
+  "last_updated": "31 December 2026 à 14:59 UTC",
   "articles": [
+    {
+      "source": "Physics Today",
+      "title": "Mixed quantum–classical evolution in open molecular systems",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244119/3411297/Mixed-quantum-classical-evolution-in-open",
+      "date": "30 Dec 2026"
+    },
+    {
+      "source": "Physics Today",
+      "title": "Fragmentation dynamics of formamide induced by intense femtosecond laser fields",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244308/3411296/Fragmentation-dynamics-of-formamide-induced-by",
+      "date": "30 Dec 2026"
+    },
+    {
+      "source": "Physics Today",
+      "title": "Effects of realistic pulse shapes in two-dimensional spectroscopy",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244116/3411289/Effects-of-realistic-pulse-shapes-in-two",
+      "date": "30 Dec 2026"
+    },
+    {
+      "source": "Physics Today",
+      "title": "Spin-dependent shadow molecular dynamics",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244117/3411288/Spin-dependent-shadow-molecular-dynamics",
+      "date": "30 Dec 2026"
+    },
     {
       "source": "Physics Today",
       "title": "Hydrogen migration-mediated ring-opening fragmentation of pyridine dication",
       "link": "https://pubs.aip.org/aip/jcp/article/165/24/244306/3411233/Hydrogen-migration-mediated-ring-opening",
       "date": "29 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Automated generation and execution of large-scale semidefinite programs for variational two-electron reduced density matrix theory",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244113/3411200/Automated-generation-and-execution-of-large-scale",
-      "date": "28 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Competitive interactions and vibrational coupling in lanthanide separations using flexible receptors",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244904/3411085/Competitive-interactions-and-vibrational-coupling",
-      "date": "24 Dec 2026"
     }
   ]
 }
