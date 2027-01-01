@@ -1,6 +1,18 @@
 {
-  "last_updated": "31 December 2026 à 14:59 UTC",
+  "last_updated": "01 January 2027 à 15:28 UTC",
   "articles": [
+    {
+      "source": "Physics Today",
+      "title": "Vibrational bonding in Br μ ·Br from correlated muonic–electronic wavefunctions",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244310/3411330/Vibrational-bonding-in-Br-Br-from-correlated",
+      "date": "31 Dec 2026"
+    },
+    {
+      "source": "Physics Today",
+      "title": "Vibrational Raman spectroscopy through semiclassical initial value representation molecular dynamics",
+      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244120/3411327/Vibrational-Raman-spectroscopy-through",
+      "date": "31 Dec 2026"
+    },
     {
       "source": "Physics Today",
       "title": "Mixed quantum–classical evolution in open molecular systems",
@@ -18,18 +30,6 @@
       "title": "Effects of realistic pulse shapes in two-dimensional spectroscopy",
       "link": "https://pubs.aip.org/aip/jcp/article/165/24/244116/3411289/Effects-of-realistic-pulse-shapes-in-two",
       "date": "30 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Spin-dependent shadow molecular dynamics",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244117/3411288/Spin-dependent-shadow-molecular-dynamics",
-      "date": "30 Dec 2026"
-    },
-    {
-      "source": "Physics Today",
-      "title": "Hydrogen migration-mediated ring-opening fragmentation of pyridine dication",
-      "link": "https://pubs.aip.org/aip/jcp/article/165/24/244306/3411233/Hydrogen-migration-mediated-ring-opening",
-      "date": "29 Dec 2026"
     }
   ]
 }
